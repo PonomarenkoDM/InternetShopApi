@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="Commands\UpsertOrUpdateProductCommand.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\InternetShopApi.Contract\InternetShopApi.Contract.csproj" />
+    <ProjectReference Include="..\InternetShopApi.Data\InternetShopApi.Data.csproj" />
+  </ItemGroup>
+
+</Project>
